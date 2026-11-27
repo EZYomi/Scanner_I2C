@@ -1,28 +1,112 @@
-# Mini Projet Scanner I2C
+# 🔎 Scanner I2C LCD – ATtiny84
 
-### Réalisé par mes soins 📌
+> Mini-projet PCB – BTS CIEL 2 (Électronique et Réseaux)
+> Réalisé par **Valentin**
 
-Dans ce répertoire vous trouverez mes différents ficher de PCB ainsi que que de codage en langage C adapté Arduino. 
+Un scanner d'adresses I2C **autonome** : on branche un module I2C (écran, capteur…), et son adresse s'affiche directement sur un écran LCD 16×2. Pas besoin de PC ni de moniteur série.
 
+Pratique quand la documentation d'un module est introuvable, ou quand un même module change d'adresse selon le fabricant.
 
-#### Matériel Utilisé 🧰
+---
 
-| Nom  🏷️    | Description 📖 |
-| ----------- | ----------- |
-| [LCD Hitachi](https://www.alldatasheet.com/datasheet-pdf/pdf/63673/HITACHI/HD44780.html)      | Ecran LCD en I2C       |
-| [Beginner Kit Grove](https://www.gotronic.fr/art-beginner-kit-grove-110061162-31759.htm)      | Beginner Kit Grove de Seeedstudio spécialement prévu pour le monde de l'éducation proposant 12 projets Arduino reposants sur 10 modules Grove.       |
-| [Broche Pogo](https://www.amazon.fr/Connecteurs-%C3%A9lectriques-Industriels-%C3%A9lectronique-Automobile/dp/B0F9LC9N87/ref=sr_1_18_sspa?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3KOYI9NY5HROW&dib=eyJ2IjoiMSJ9.8agn-p5RU884GjmctHngVaw38WZ8QR_x19pRdE1nuCrHeSdvz4q5IwNY3RV67dovoLLWUoWPLOadWBapfy3xcv7TXvfdvYMzYT3YVmWDnaX8qZfVgV1Zi2P-v6lGEjXEtML1IxxYgfLoKAuZ2CPc_V95-OBpd-mmGAkokWG-ELojFpAKphBq2-IrJhT4wf811Pz9_4ANHTz2h0NharQUT2y0uVdjxz91WWGvPjFvyl7G6qNUA6HCWjMKs9LSrpubqwIRaz7f5q0FzqJ6RuAYgDHNuwXUS2lEImtChZe6Hvo.dxwsfJOrP5SxurNdvKnmHxaJozR2LFn7prHrE1S2rZw&dib_tag=se&keywords=broche+pogo&qid=1790951161&sprefix=broche+pogo%2Caps%2C1325&sr=8-18-spons&aref=wVf9xaEqUO&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1)      | Connecteur Facile d'utilisation      |
-| [Liquid Crystal](https://docs.arduino.cc/libraries/liquidcrystal/)      | Bibliothèque Arduino. Cette bibliothèque permet à une carte Arduino/Genuino de contrôler des écrans LCD basés sur le chipset Hitachi HD44780 (ou compatible), présent dans la plupart des écrans LCD à affichage texte. Elle fonctionne en mode 4 ou 8 bits (c'est-à-dire en utilisant 4 ou 8 lignes de données en plus des lignes rs, enable et, éventuellement, rw de contrôle).       |
+## 📂 Contenu du dépôt
 
+| Dossier / fichier | Contenu |
+| --- | --- |
+| `code/Scanner_I2C/Scanner_I2C.ino` | Programme en C (IDE Arduino) |
+| `code/Scanner_I2C/Scanner_I2C.ino.tiny14.hex` | Programme compilé, à charger dans SimulIDE |
+| `code/scanner.sim1` | Simulation du montage sous SimulIDE |
+| `kicad/Scanner_I2C/` | Projet KiCad (schéma + PCB) et sauvegardes |
+| `kicad/Scanner_I2C_Gainche_valentin.7z` | Archive du projet KiCad |
+| `docs/` | Cahier des charges et datasheet de l'ATtiny24/44/84 |
 
-#### Feuille de route 🗃️
+---
 
-- [x] Imagination et conception du schéma et du PCB
-- [] Programmer en Langage C / Arduino
-- [] Prévoir une procédure de test complète
-- [] Versionnage du projet a l'aide de GIT
-- [] Création d'un README esthéthique et mise à jour
+## ⚙️ Fonctionnement
 
-Pour plus d'information vous pouvez me contacter. [📑](https://mail.google.com/mail/u/0/?service=mail&flowName=GlifWebSignIn&flowEntry=AccountChooser&ec=asw-gmail-globalnav-signin#inbox?compose=new)
+1. Au démarrage, l'écran affiche `Scan I2C ...`.
+2. Le programme teste une à une les adresses de `0x01` à `0x7E` (`Test : 0x..`).
+3. Si un composant répond, l'écran affiche :
+   ```
+   Composant trouve
+   Adresse : 0x3C
+   ```
+4. En fin de scan, il affiche le nombre de composants trouvés, ou `Aucun composant`.
+5. Le scan recommence en boucle.
 
-#### Merci d'avoir pris connaissance de ce répertoire traitant de mon Mini Projet
+Un seul module est branché à la fois, donc la première adresse trouvée est la bonne.
+
+---
+
+## 🧰 Matériel
+
+| Composant | Valeur / référence | Quantité |
+| --- | --- | --- |
+| Microcontrôleur | [ATtiny84](docs/ATTINY24.PDF) (boîtier DIP-14) | 1 |
+| Écran LCD | [Hitachi HD44780](https://www.alldatasheet.com/datasheet-pdf/pdf/63673/HITACHI/HD44780.html) 16×2, en mode parallèle 4 bits | 1 |
+| Résistances de tirage I2C | 4,7 kΩ | 2 |
+| Potentiomètre (contraste LCD) | 10 kΩ horizontal | 1 |
+| Condensateur de découplage | 100 nF | 1 |
+| Interrupteur | SPST | 1 |
+| Bornier à vis | 5,08 mm | 1 |
+| Connecteur du module I2C | PinHeader 4 broches | 1 |
+| Points de test | TP1 à TP6 | 6 |
+
+---
+
+## 🔌 Brochage
+
+Les numéros de broches sont ceux du core ATtiny de **damellis** (A0 à A7 = broches 0 à 7, B2 = 8, B1 = 9, B0 = 10).
+
+| Signal | Port ATtiny84 | Broche Arduino |
+| --- | --- | --- |
+| LCD RS | PB1 | 9 |
+| LCD EN | PB0 | 10 |
+| LCD D4 | PA0 | 0 |
+| LCD D5 | PA1 | 1 |
+| LCD D6 | PA2 | 2 |
+| LCD D7 | PA3 | 3 |
+| I2C SCL | PA4 | 4 |
+| I2C SDA | PA6 | 6 |
+
+LCD RW → GND. SDA et SCL sont chacune reliées au +5 V par une résistance de 4,7 kΩ.
+
+> ⚠️ L'ATtiny84 n'a pas de module I2C matériel (TWI), seulement une interface **USI**. La bibliothèque `Wire.h` ne fonctionne donc pas : on utilise **TinyWireM**, et SCL/SDA sont obligatoirement sur PA4/PA6.
+
+---
+
+## 💻 Programmation
+
+### Installation
+
+1. Dans l'IDE Arduino, ajouter l'URL du core ATtiny dans *Préférences → URL de gestionnaire de cartes supplémentaires* :
+   ```
+   https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
+   ```
+2. Installer **attiny** dans le gestionnaire de cartes.
+3. Installer la bibliothèque **TinyWireM** (LiquidCrystal est déjà incluse).
+---
+
+## 🖥️ Simulation (SimulIDE)
+
+1. Ouvrir `code/scanner.sim1`.
+2. Charger le firmware `Scanner_I2C.ino.tiny14.hex` dans le tiny84 (clic droit → *Charger le firmware*).
+3. Vérifier que la source de tension des résistances de tirage est **allumée** (bouton orange).
+4. Lancer la simulation : l'écran SSD1306 est détecté à l'adresse **0x3C**.
+---
+
+## 🗃️ Feuille de route
+
+- [x] Conception du schéma et du PCB
+- [x] Programmation en C / Arduino
+- [x] Simulation sous SimulIDE
+- [ ] Procédure de test complète
+- [ ] Gamme de montage
+- [ ] Diagramme SysML de séquence
+- [ ] Dossier technique
+- [x] Versionnage avec Git
+- [x] README
+
+---
+
+#### Merci d'avoir pris connaissance de ce dépôt 🙏
