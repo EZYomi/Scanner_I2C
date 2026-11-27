@@ -507,7 +507,7 @@
 	(footprint "Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "25c41aee-b9d9-48e5-a10d-f2b2e1c6e9f5")
-		(at 79.5 103 180)
+		(at 79 92 180)
 		(descr "Through hole straight pin header, 1x01, 1.00mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 1.00mm single row")
 		(property "Reference" "TP1"
@@ -1440,7 +1440,7 @@
 	(footprint "Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "8f08c6f5-dc41-42e1-b8b0-fe96ba9f52eb")
-		(at 104 77.5 180)
+		(at 89.5 78 180)
 		(descr "Through hole straight pin header, 1x01, 1.00mm pitch, single row")
 		(tags "Through hole pin header THT 1x01 1.00mm single row")
 		(property "Reference" "TP2"
@@ -3181,8 +3181,8 @@
 		)
 	)
 	(gr_rect
-		(start 39.5 35)
-		(end 110.5 113.5)
+		(start 39.5 39.5)
+		(end 100 106.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -3192,13 +3192,13 @@
 		(uuid "a0144901-2eec-4043-a4ff-261384de6e56")
 	)
 	(gr_text "Fait par GAINCHE Valentin	\nBTS CIEL2 Lycée Paul Langevin 2026"
-		(at 42.5 112 0)
+		(at 41.5 105 0)
 		(layer "Edge.Cuts")
 		(uuid "83012bce-e4d1-4804-ab9c-b717a70d1d52")
 		(effects
 			(font
-				(size 2 1.5)
-				(thickness 0.3)
+				(size 1.5 1)
+				(thickness 0.25)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -3429,12 +3429,28 @@
 		(uuid "e67eecc9-6e73-428f-a7a8-29e9f47732f2")
 	)
 	(segment
+		(start 89.5 78)
+		(end 89.5 75.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net 8)
+		(uuid "01de138f-3008-43e1-ba4a-f1512c4686b1")
+	)
+	(segment
 		(start 70.5 77.23)
 		(end 70.5 67.4)
 		(width 0.2)
 		(layer "B.Cu")
 		(net 8)
 		(uuid "0f46e173-6242-4d60-b572-fd15263b5649")
+	)
+	(segment
+		(start 90.75 74.25)
+		(end 88.75 72.25)
+		(width 0.2)
+		(layer "B.Cu")
+		(net 8)
+		(uuid "2be0dc76-dc7a-45e4-9948-a4244d17e554")
 	)
 	(segment
 		(start 79 72.25)
@@ -3445,12 +3461,12 @@
 		(uuid "2c0bdf25-a387-4d31-8750-a75615ccdaf7")
 	)
 	(segment
-		(start 99.61 77.5)
-		(end 96.805 80.305)
+		(start 89.5 75.5)
+		(end 90.75 74.25)
 		(width 0.2)
 		(layer "B.Cu")
 		(net 8)
-		(uuid "46d7c6c7-b300-4227-8ce7-bee922907eac")
+		(uuid "7beaec51-cc3a-4619-a47d-b76b54b5f533")
 	)
 	(segment
 		(start 70.5 67.4)
@@ -3459,14 +3475,6 @@
 		(layer "B.Cu")
 		(net 8)
 		(uuid "8694e35b-b648-4ce1-aada-3fe6fd3c4231")
-	)
-	(segment
-		(start 104 77.5)
-		(end 99.61 77.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net 8)
-		(uuid "9cc8dbfa-7719-44d0-b35d-48423face9b6")
 	)
 	(segment
 		(start 88.75 72.25)
@@ -3478,7 +3486,7 @@
 	)
 	(segment
 		(start 96.805 80.305)
-		(end 88.75 72.25)
+		(end 90.75 74.25)
 		(width 0.2)
 		(layer "B.Cu")
 		(net 8)
@@ -3845,8 +3853,16 @@
 		(uuid "26a41e73-a997-4770-be9a-2e411cda40d7")
 	)
 	(segment
-		(start 89.185 91.315)
+		(start 83.75 96.75)
 		(end 81 99.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net 17)
+		(uuid "2157f447-81a6-4b98-9ed8-84ee617eccee")
+	)
+	(segment
+		(start 89.185 91.315)
+		(end 83.75 96.75)
 		(width 0.2)
 		(layer "B.Cu")
 		(net 17)
@@ -3861,20 +3877,20 @@
 		(uuid "4754d7dd-310a-46eb-b57a-3b27aa57a40d")
 	)
 	(segment
+		(start 79 92)
+		(end 83.75 96.75)
+		(width 0.2)
+		(layer "B.Cu")
+		(net 17)
+		(uuid "8023d511-ea09-44cc-a877-2d1670456f2c")
+	)
+	(segment
 		(start 89.185 85.4875)
 		(end 89.185 91.315)
 		(width 0.2)
 		(layer "B.Cu")
 		(net 17)
 		(uuid "89d99d0d-b75c-4c5c-a902-c1a54fba4441")
-	)
-	(segment
-		(start 79.5 101)
-		(end 81 99.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net 17)
-		(uuid "a191e61c-fc46-4d62-a574-ac418a4958df")
 	)
 	(segment
 		(start 46 76.81)
@@ -3899,14 +3915,6 @@
 		(layer "B.Cu")
 		(net 17)
 		(uuid "dbeb91d8-2254-474c-8f08-8ec69e9e0bdf")
-	)
-	(segment
-		(start 79.5 103)
-		(end 79.5 101)
-		(width 0.2)
-		(layer "B.Cu")
-		(net 17)
-		(uuid "de6220dc-da1d-4a3a-9225-1cdda8112fdd")
 	)
 	(segment
 		(start 47 77.81)
