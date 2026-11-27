@@ -609,11 +609,6 @@
     "subpart_first_id": 65,
     "subpart_id_separator": 0
   },
-  "sheets": [
-    [
-      "7a131ca2-2526-406b-81a5-53a772667977",
-      "Root"
-    ]
-  ],
+  "sheets": [],
   "text_variables": {}
 }
