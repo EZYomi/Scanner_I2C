@@ -847,24 +847,6 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 0 180)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name "3"
@@ -875,6 +857,24 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1948,46 +1948,6 @@
 			(embedded_fonts no)
 		)
 	)
-	(no_connect
-		(at 53.34 91.44)
-		(uuid "d6ec354c-3b6c-4ea7-842d-dde2de42300c")
-	)
-	(no_connect
-		(at 53.34 93.98)
-		(uuid "708b68be-a1c6-4cb8-bdbd-8aa91a8ad3a4")
-	)
-	(no_connect
-		(at 111.76 76.2)
-		(uuid "5975235c-5cc7-49f9-be6f-ee60cabc7b30")
-	)
-	(no_connect
-		(at 111.76 78.74)
-		(uuid "8125d64c-2d49-48df-a777-bfc7f9aa1343")
-	)
-	(no_connect
-		(at 111.76 91.44)
-		(uuid "50fba6a3-d28b-4a23-94b3-2a65f800279e")
-	)
-	(no_connect
-		(at 111.76 93.98)
-		(uuid "2feddac0-711a-46ab-be8d-464ab29a1aa3")
-	)
-	(no_connect
-		(at 107.95 132.08)
-		(uuid "5ec28baa-b11d-40c5-870c-8e2259c4e47d")
-	)
-	(no_connect
-		(at 107.95 137.16)
-		(uuid "6db1081d-2fac-4abc-9b1d-0fd2a2fa97b7")
-	)
-	(no_connect
-		(at 107.95 147.32)
-		(uuid "ca580921-f710-44de-98b6-15643f2bc1f4")
-	)
-	(no_connect
-		(at 107.95 149.86)
-		(uuid "e7bc0042-09e6-4acf-bf64-cbfbd5737aee")
-	)
 	(junction
 		(at 160.02 116.84)
 		(diameter 0)
@@ -2059,6 +2019,46 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f6b164c1-a972-4112-918d-c8135c8b3ae5")
+	)
+	(no_connect
+		(at 111.76 93.98)
+		(uuid "2feddac0-711a-46ab-be8d-464ab29a1aa3")
+	)
+	(no_connect
+		(at 111.76 91.44)
+		(uuid "50fba6a3-d28b-4a23-94b3-2a65f800279e")
+	)
+	(no_connect
+		(at 111.76 76.2)
+		(uuid "5975235c-5cc7-49f9-be6f-ee60cabc7b30")
+	)
+	(no_connect
+		(at 107.95 132.08)
+		(uuid "5ec28baa-b11d-40c5-870c-8e2259c4e47d")
+	)
+	(no_connect
+		(at 107.95 137.16)
+		(uuid "6db1081d-2fac-4abc-9b1d-0fd2a2fa97b7")
+	)
+	(no_connect
+		(at 53.34 93.98)
+		(uuid "708b68be-a1c6-4cb8-bdbd-8aa91a8ad3a4")
+	)
+	(no_connect
+		(at 111.76 78.74)
+		(uuid "8125d64c-2d49-48df-a777-bfc7f9aa1343")
+	)
+	(no_connect
+		(at 107.95 147.32)
+		(uuid "ca580921-f710-44de-98b6-15643f2bc1f4")
+	)
+	(no_connect
+		(at 53.34 91.44)
+		(uuid "d6ec354c-3b6c-4ea7-842d-dde2de42300c")
+	)
+	(no_connect
+		(at 107.95 149.86)
+		(uuid "e7bc0042-09e6-4acf-bf64-cbfbd5737aee")
 	)
 	(wire
 		(pts
@@ -2172,6 +2172,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 81.28) (xy 53.34 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "283a9741-507e-425e-a39d-8ce193133aaf")
+	)
+	(wire
+		(pts
 			(xy 60.96 139.7) (xy 60.96 160.02)
 		)
 		(stroke
@@ -2282,6 +2292,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 86.36) (xy 45.72 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dff1f2d-3dde-45f0-969b-eda296df67fc")
+	)
+	(wire
+		(pts
 			(xy 49.53 83.82) (xy 53.34 83.82)
 		)
 		(stroke
@@ -2289,6 +2309,16 @@
 			(type default)
 		)
 		(uuid "63cc0edb-9491-467f-88e2-7ab2e07cf62d")
+	)
+	(wire
+		(pts
+			(xy 123.19 93.98) (xy 111.76 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "676cf0d4-e52f-4cfe-97c7-489f2c73d579")
 	)
 	(wire
 		(pts
@@ -2409,6 +2439,16 @@
 			(type default)
 		)
 		(uuid "9e9a03c7-93bc-49fd-a739-8c4f73adfa09")
+	)
+	(wire
+		(pts
+			(xy 111.76 91.44) (xy 123.19 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0988342-550a-4c4c-a43f-f6d182f16560")
 	)
 	(wire
 		(pts
@@ -2659,6 +2699,71 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 45.72 86.36 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0aeecb95-6f08-44c7-b426-113463c68005")
+		(property "Reference" "#PWR09"
+			(at 45.72 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 45.72 86.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.72 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 45.72 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b7f4847-1535-482b-9b8a-b43abc34a90e")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 48.26 76.2 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -2719,6 +2824,71 @@
 			(project ""
 				(path "/7a131ca2-2526-406b-81a5-53a772667977"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 27.94 77.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15d5a8c1-67fd-4be5-bb93-4f58d4cb7768")
+		(property "Reference" "#PWR10"
+			(at 27.94 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 27.94 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 27.94 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "138f8c9a-b720-455a-9937-ede6b0ab9aa1")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR10")
 					(unit 1)
 				)
 			)
@@ -2968,6 +3138,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 123.19 93.98 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "310dcd8d-e495-4afe-9f72-fa35d887c984")
+		(property "Reference" "#PWR015"
+			(at 129.54 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 127 93.9799 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "305d4f7c-4940-4c39-a1c4-a644beea9521")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 90.17 106.68 90)
 		(unit 1)
@@ -3027,6 +3264,71 @@
 			(project "Scanner_I2C"
 				(path "/7a131ca2-2526-406b-81a5-53a772667977"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 20.32 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3be77639-059b-446d-a7e4-1bac663f0571")
+		(property "Reference" "#PWR12"
+			(at 20.32 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 20.32 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 20.32 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "61f70386-26ab-4b7a-9f7f-86580df35b38")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR12")
 					(unit 1)
 				)
 			)
@@ -3372,6 +3674,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 123.19 91.44 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "791ba29a-ae3f-471c-961b-e2e87b3cdcbe")
+		(property "Reference" "#PWR014"
+			(at 119.38 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 127 91.4399 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 123.19 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ae622a17-a3b8-4138-b771-6d1b51943903")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 195.58 132.08 270)
 		(unit 1)
@@ -3504,6 +3873,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 20.32 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aafa6ae1-4c96-4a51-946e-87dd448432e3")
+		(property "Reference" "#PWR13"
+			(at 20.32 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 20.32 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b823134f-d204-423f-9866-c9706ccd053e")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 49.53 119.38 90)
 		(unit 1)
@@ -3563,6 +3997,73 @@
 			(project "Scanner_I2C"
 				(path "/7a131ca2-2526-406b-81a5-53a772667977"
 					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Screw_Terminal_01x02")
+		(at 25.4 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b522e41f-7472-4b74-a69e-a4351b927623")
+		(property "Reference" "J2"
+			(at 25.4 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Alim 5V"
+			(at 25.4 146.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 25.4 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 25.4 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Bornier a vis 5,08 mm - alimentation 5 V"
+			(at 25.4 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6e5b5fe4-0b73-44ce-a0e6-333b42121d3b")
+		)
+		(pin "2"
+			(uuid "5c013bc5-54cb-475c-b4bd-de96f22496b5")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -3815,6 +4316,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 27.94 85.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5c20c7e-925b-4c04-807a-e37e1903de37")
+		(property "Reference" "#PWR11"
+			(at 27.94 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 27.94 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 27.94 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "78cedabc-7425-497b-9711-e99cb6fd0608")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "#PWR11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 175.26 128.27 0)
 		(unit 1)
@@ -3957,6 +4523,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 27.94 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eff3e6a3-d48e-413b-aaf2-221ddb384a90")
+		(property "Reference" "RV1"
+			(at 23.495 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 25.4 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-H01_Horizontal"
+			(at 27.94 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 27.94 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometre de reglage du contraste LCD"
+			(at 27.94 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "46959596-1fb0-4d7a-adc7-c4f9a0447f52")
+		)
+		(pin "2"
+			(uuid "dd6994d2-f419-421d-a89d-b9f09788ad78")
+		)
+		(pin "3"
+			(uuid "3622cf4a-cf69-4084-94e3-f8e79514a73b")
+		)
+		(instances
+			(project "Scanner_I2C"
+				(path "/7a131ca2-2526-406b-81a5-53a772667977"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 160.02 102.87 0)
 		(unit 1)
@@ -4083,488 +4719,6 @@
 			(project ""
 				(path "/7a131ca2-2526-406b-81a5-53a772667977"
 					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 53.34 86.36) (xy 45.72 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5dff1f2d-3dde-45f0-969b-eda296df67fc")
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 45.72 86.36 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0aeecb95-6f08-44c7-b426-113463c68005")
-		(property "Reference" "#PWR09"
-			(at 45.72 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 86.36 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 45.72 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "0b7f4847-1535-482b-9b8a-b43abc34a90e")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer")
-		(at 27.94 81.28 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "eff3e6a3-d48e-413b-aaf2-221ddb384a90")
-		(property "Reference" "RV1"
-			(at 23.495 81.28 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 25.4 81.28 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Potentiometer_THT:Potentiometer_Piher_PT-10-H01_Horizontal"
-			(at 27.94 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 27.94 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Potentiometre de reglage du contraste LCD"
-			(at 27.94 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "46959596-1fb0-4d7a-adc7-c4f9a0447f52")
-		)
-		(pin "2"
-			(uuid "dd6994d2-f419-421d-a89d-b9f09788ad78")
-		)
-		(pin "3"
-			(uuid "3622cf4a-cf69-4084-94e3-f8e79514a73b")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "RV1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 27.94 77.47 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "15d5a8c1-67fd-4be5-bb93-4f58d4cb7768")
-		(property "Reference" "#PWR10"
-			(at 27.94 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 27.94 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 27.94 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "138f8c9a-b720-455a-9937-ede6b0ab9aa1")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "#PWR10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 27.94 85.09 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d5c20c7e-925b-4c04-807a-e37e1903de37")
-		(property "Reference" "#PWR11"
-			(at 27.94 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 27.94 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 27.94 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 27.94 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 27.94 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "78cedabc-7425-497b-9711-e99cb6fd0608")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "#PWR11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 30.48 81.28) (xy 53.34 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "283a9741-507e-425e-a39d-8ce193133aaf")
-	)
-	(symbol
-		(lib_id "Connector:Screw_Terminal_01x02")
-		(at 25.4 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "b522e41f-7472-4b74-a69e-a4351b927623")
-		(property "Reference" "J2"
-			(at 25.4 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Alim 5V"
-			(at 25.4 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 25.4 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 25.4 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Bornier a vis 5,08 mm - alimentation 5 V"
-			(at 25.4 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6e5b5fe4-0b73-44ce-a0e6-333b42121d3b")
-		)
-		(pin "2"
-			(uuid "5c013bc5-54cb-475c-b4bd-de96f22496b5")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 20.32 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "3be77639-059b-446d-a7e4-1bac663f0571")
-		(property "Reference" "#PWR12"
-			(at 20.32 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 20.32 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 20.32 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "61f70386-26ab-4b7a-9f7f-86580df35b38")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "#PWR12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 20.32 142.24 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "aafa6ae1-4c96-4a51-946e-87dd448432e3")
-		(property "Reference" "#PWR13"
-			(at 20.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 20.32 146.05 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 20.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 20.32 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b823134f-d204-423f-9866-c9706ccd053e")
-		)
-		(instances
-			(project "Scanner_I2C"
-				(path "/7a131ca2-2526-406b-81a5-53a772667977"
-					(reference "#PWR13")
 					(unit 1)
 				)
 			)
