@@ -13,12 +13,12 @@ Pratique quand la documentation d'un module est introuvable, ou quand un même m
 
 | Dossier / fichier | Contenu |
 | --- | --- |
-| `code/Scanner_I2C/Scanner_I2C.ino` | Programme en C (IDE Arduino) |
+| `code/Scanner_I2C/Scanner_I2C.ino` | Programme en C |
 | `code/Scanner_I2C/Scanner_I2C.ino.tiny14.hex` | Programme compilé, à charger dans SimulIDE |
 | `code/scanner.sim1` | Simulation du montage sous SimulIDE |
 | `kicad/Scanner_I2C/` | Projet KiCad (schéma + PCB) et sauvegardes |
 | `kicad/Scanner_I2C_Gainche_valentin.7z` | Archive du projet KiCad |
-| `docs/` | Cahier des charges et datasheet de l'ATtiny24/44/84 |
+| `docs/` | Cahier des charges et datasheet de l'ATtiny24/44/84 / Gamme de Montage et Fiche de Maintenance |
 
 ---
 
@@ -54,54 +54,13 @@ Un seul module est branché à la fois, donc la première adresse trouvée est l
 
 ---
 
-## 🔌 Brochage
-
-Les numéros de broches sont ceux du core ATtiny de **damellis** (A0 à A7 = broches 0 à 7, B2 = 8, B1 = 9, B0 = 10).
-
-| Signal | Port ATtiny84 | Broche Arduino |
-| --- | --- | --- |
-| LCD RS | PB1 | 9 |
-| LCD EN | PB0 | 10 |
-| LCD D4 | PA0 | 0 |
-| LCD D5 | PA1 | 1 |
-| LCD D6 | PA2 | 2 |
-| LCD D7 | PA3 | 3 |
-| I2C SCL | PA4 | 4 |
-| I2C SDA | PA6 | 6 |
-
-LCD RW → GND. SDA et SCL sont chacune reliées au +5 V par une résistance de 4,7 kΩ.
-
-> ⚠️ L'ATtiny84 n'a pas de module I2C matériel (TWI), seulement une interface **USI**. La bibliothèque `Wire.h` ne fonctionne donc pas : on utilise **TinyWireM**, et SCL/SDA sont obligatoirement sur PA4/PA6.
-
----
-
-## 💻 Programmation
-
-### Installation
-
-1. Dans l'IDE Arduino, ajouter l'URL du core ATtiny dans *Préférences → URL de gestionnaire de cartes supplémentaires* :
-   ```
-   https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json
-   ```
-2. Installer **attiny** dans le gestionnaire de cartes.
-3. Installer la bibliothèque **TinyWireM** (LiquidCrystal est déjà incluse).
----
-
-## 🖥️ Simulation (SimulIDE)
-
-1. Ouvrir `code/scanner.sim1`.
-2. Charger le firmware `Scanner_I2C.ino.tiny14.hex` dans le tiny84 (clic droit → *Charger le firmware*).
-3. Vérifier que la source de tension des résistances de tirage est **allumée** (bouton orange).
-4. Lancer la simulation : l'écran SSD1306 est détecté à l'adresse **0x3C**.
----
-
 ## 🗃️ Feuille de route
 
 - [x] Conception du schéma et du PCB
 - [x] Programmation en C / Arduino
 - [x] Simulation sous SimulIDE
-- [ ] Procédure de test complète
-- [ ] Gamme de montage
+- [X] Procédure de test complète
+- [X] Gamme de montage
 - [ ] Diagramme SysML de séquence
 - [ ] Dossier technique
 - [x] Versionnage avec Git
@@ -109,4 +68,4 @@ LCD RW → GND. SDA et SCL sont chacune reliées au +5 V par une résistance de 
 
 ---
 
-#### Merci d'avoir pris connaissance de ce dépôt 🙏
+#### Merci d'avoir pris connaissance de ce dépôt
