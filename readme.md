@@ -18,7 +18,7 @@ Pratique quand la documentation d'un module est introuvable, ou quand un même m
 | `code/scanner.sim1` | Simulation du montage sous SimulIDE |
 | `kicad/Scanner_I2C/` | Projet KiCad (schéma + PCB) et sauvegardes |
 | `kicad/Scanner_I2C_Gainche_valentin.7z` | Archive du projet KiCad |
-| `docs/` | Cahier des charges et datasheet de l'ATtiny24/44/84 / Gamme de Montage et Fiche de Maintenance |
+| `docs/` | Cahier des charges, datasheet de l'ATtiny24/44/84, gamme de montage et fiche de maintenance, diagramme SysML de séquence, dossier technique |
 
 ---
 
@@ -42,14 +42,14 @@ Un seul module est branché à la fois, donc la première adresse trouvée est l
 
 | Composant | Valeur / référence | Quantité |
 | --- | --- | --- |
-| Microcontrôleur | [ATtiny84](docs/ATTINY24.PDF) (boîtier DIP-14) | 1 |
-| Écran LCD | [Hitachi HD44780](https://www.alldatasheet.com/datasheet-pdf/pdf/63673/HITACHI/HD44780.html) 16×2, en mode parallèle 4 bits | 1 |
-| Résistances de tirage I2C | 4,7 kΩ | 2 |
-| Potentiomètre (contraste LCD) | 10 kΩ horizontal | 1 |
-| Condensateur de découplage | 100 nF | 1 |
-| Interrupteur | SPST | 1 |
-| Bornier à vis | 5,08 mm | 1 |
-| Connecteur du module I2C | PinHeader 4 broches | 1 |
+| Microcontrôleur (U1) | [ATtiny84A-P](docs/ATTINY24.PDF) (boîtier DIP-14) | 1 |
+| Écran LCD (LCD1) | [Hitachi HD44780](https://www.alldatasheet.com/datasheet-pdf/pdf/63673/HITACHI/HD44780.html) 16×2, en mode parallèle 4 bits | 1 |
+| Résistances de tirage I2C (R1, R2) | 4,7 kΩ | 2 |
+| Potentiomètre de contraste LCD (RV1) | 10 kΩ horizontal | 1 |
+| Condensateur de découplage (C1) | 100 nF | 1 |
+| Interrupteur des résistances de tirage (SW1) | SPST | 1 |
+| Bornier à vis d'alimentation 5 V (J2) | 5,08 mm, 2 points | 1 |
+| Connecteur du module I2C (J1) | PinHeader 4 broches : SDA, GND, SCL, +5 V | 1 |
 | Points de test | TP1 à TP6 | 6 |
 
 ---
@@ -59,8 +59,8 @@ Un seul module est branché à la fois, donc la première adresse trouvée est l
 - [x] Conception du schéma et du PCB
 - [x] Programmation en C / Arduino
 - [x] Simulation sous SimulIDE
-- [X] Procédure de test complète
-- [X] Gamme de montage
+- [x] Procédure de test complète
+- [x] Gamme de montage
 - [x] Diagramme SysML de séquence
 - [x] Dossier technique
 - [x] Versionnage avec Git
