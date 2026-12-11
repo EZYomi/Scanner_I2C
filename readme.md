@@ -61,8 +61,8 @@ Un seul module est branché à la fois, donc la première adresse trouvée est l
 - [x] Simulation sous SimulIDE
 - [X] Procédure de test complète
 - [X] Gamme de montage
-- [ ] Diagramme SysML de séquence
-- [ ] Dossier technique
+- [x] Diagramme SysML de séquence
+- [x] Dossier technique
 - [x] Versionnage avec Git
 - [x] README
 
